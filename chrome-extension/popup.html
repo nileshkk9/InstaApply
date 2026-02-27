@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instahyre Auto Apply</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <h1>Instahyre Auto Apply</h1>
+
+      <label class="field">
+        <span>Delay (ms)</span>
+        <input id="delayMs" type="number" min="500" step="100" />
+      </label>
+
+      <label class="field">
+        <span>Max applies</span>
+        <input id="maxApplies" type="number" min="1" step="1" />
+      </label>
+
+      <div class="stats">
+        <div><strong>Applied:</strong> <span id="appliedCount">0</span></div>
+        <div><strong>Status:</strong> <span id="status">Idle</span></div>
+      </div>
+
+      <div class="actions">
+        <button id="startBtn" class="primary">Start</button>
+        <button id="stopBtn" class="danger">Stop</button>
+        <button id="resetBtn" class="ghost">Reset Count</button>
+      </div>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

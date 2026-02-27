@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Instahyre Auto Apply",
+  "version": "1.0.0",
+  "description": "Automates repetitive Apply clicks on Instahyre job pages.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://*.instahyre.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Instahyre Auto Apply"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.instahyre.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
